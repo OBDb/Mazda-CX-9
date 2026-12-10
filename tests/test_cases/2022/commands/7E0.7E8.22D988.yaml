@@ -4,20 +4,11 @@ test_cases:
     CX9_BAT_ACCUMULATED_AMP: -37.715
   response: 7E80562D98830A9
 - expected_values:
-    CX9_BAT_ACCUMULATED_AMP: -37.51
-  response: 7E80562D98830D2
-- expected_values:
     CX9_BAT_ACCUMULATED_AMP: -37.28
   response: 7E80562D9883100
 - expected_values:
-    CX9_BAT_ACCUMULATED_AMP: -37.1
-  response: 7E80562D9883124
+    CX9_BAT_ACCUMULATED_AMP: -36.11
+  response: 7E80562D98831EA
 - expected_values:
-    CX9_BAT_ACCUMULATED_AMP: -36.925
-  response: 7E80562D9883147
-- expected_values:
-    CX9_BAT_ACCUMULATED_AMP: -36.76
-  response: 7E80562D9883168
-- expected_values:
-    CX9_BAT_ACCUMULATED_AMP: -36.605
-  response: 7E80562D9883187
+    CX9_BAT_ACCUMULATED_AMP: -35.99
+  response: 7E80562D9883202

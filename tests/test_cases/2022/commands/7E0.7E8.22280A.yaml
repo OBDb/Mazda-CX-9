@@ -4,5 +4,14 @@ test_cases:
     CX9_BRAKE_FLUID_P: 0
   response: 7E80562280A0000
 - expected_values:
+    CX9_BRAKE_FLUID_P: 10.9375
+  response: 7E80562280A000E
+- expected_values:
+    CX9_BRAKE_FLUID_P: 87.5
+  response: 7E80562280A0070
+- expected_values:
+    CX9_BRAKE_FLUID_P: 292.1875
+  response: 7E80562280A0176
+- expected_values:
     CX9_BRAKE_FLUID_P: 1034.375
   response: 7E80562280A052C

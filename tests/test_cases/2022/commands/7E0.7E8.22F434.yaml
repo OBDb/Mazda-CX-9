@@ -1,23 +1,20 @@
 command_id: 7E0.7E8.22F434
 test_cases:
 - expected_values:
-    CX9_AIR_FUEL_RAT: 14.51611
-  response: 7E80762F4347EEA7FEB
-- expected_values:
-    CX9_AIR_FUEL_RAT: 14.559
-  response: 7E80762F4347F4A7FEF
+    CX9_AIR_FUEL_RAT: 14.09479
+  response: 7E80762F4347B3B7FBB
 - expected_values:
     CX9_AIR_FUEL_RAT: 14.64389
   response: 7E80762F43480087FF8
 - expected_values:
-    CX9_AIR_FUEL_RAT: 14.65417
-  response: 7E80762F434801F7FF9
-- expected_values:
-    CX9_AIR_FUEL_RAT: 14.71984
-  response: 7E80762F43480B27FFC
+    CX9_AIR_FUEL_RAT: 14.66846
+  response: 7E80762F434803F7FFE
 - expected_values:
     CX9_AIR_FUEL_RAT: 14.78105
   response: 7E80762F434813B8001
 - expected_values:
-    CX9_AIR_FUEL_RAT: 27.74905
-  response: 7E80762F434F29C81CC
+    CX9_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF8218
+- expected_values:
+    CX9_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF8343

@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     CX9_BAT_ESTIMATED_ST_CHG: 52
   response: '7E80462402834'
+- expected_values:
+    CX9_BAT_ESTIMATED_ST_CHG: 53
+  response: '7E80462402835'
+- expected_values:
+    CX9_BAT_ESTIMATED_ST_CHG: 54
+  response: '7E80462402836'

@@ -4,14 +4,23 @@ test_cases:
     CX9_BCM_STEER_ANG_ACT: -81.7
   response: 768056233021B47
 - expected_values:
+    CX9_BCM_STEER_ANG_ACT: -3.1
+  response: '768056233021E59'
+- expected_values:
     CX9_BCM_STEER_ANG_ACT: -0.8
   response: '768056233021E70'
+- expected_values:
+    CX9_BCM_STEER_ANG_ACT: 0
+  response: '768056233021E78'
 - expected_values:
     CX9_BCM_STEER_ANG_ACT: 1.1
   response: '768056233021E83'
 - expected_values:
     CX9_BCM_STEER_ANG_ACT: 2.6
   response: '768056233021E92'
+- expected_values:
+    CX9_BCM_STEER_ANG_ACT: 51.1
+  response: '768056233022077'
 - expected_values:
     CX9_BCM_STEER_ANG_ACT: 5773
   response: 76805623302FFFF

@@ -4,20 +4,11 @@ test_cases:
     CX9_TQ_ACT: 9
   response: 7E905621EE401C2
 - expected_values:
-    CX9_TQ_ACT: 11
-  response: 7E905621EE40226
+    CX9_TQ_ACT: 164
+  response: 7E905621EE42008
 - expected_values:
-    CX9_TQ_ACT: 207
-  response: 7E905621EE4286E
-- expected_values:
-    CX9_TQ_ACT: 271
-  response: 7E905621EE434EE
-- expected_values:
-    CX9_TQ_ACT: -58
-  response: 7E905621EE4F4AC
-- expected_values:
-    CX9_TQ_ACT: -24
-  response: 7E905621EE4FB50
+    CX9_TQ_ACT: 655
+  response: 7E905621EE47FFF
 - expected_values:
     CX9_TQ_ACT: -18
   response: 7E905621EE4FC7C

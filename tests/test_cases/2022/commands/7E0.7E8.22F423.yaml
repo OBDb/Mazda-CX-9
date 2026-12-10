@@ -4,20 +4,8 @@ test_cases:
     CX9_FUEL_P: 30600
   response: 7E80562F4230132
 - expected_values:
-    CX9_FUEL_P: 33700
-  response: 7E80562F4230151
+    CX9_FUEL_P: 101700
+  response: 7E80562F42303F9
 - expected_values:
-    CX9_FUEL_P: 36400
-  response: 7E80562F423016C
-- expected_values:
-    CX9_FUEL_P: 37800
-  response: 7E80562F423017A
-- expected_values:
-    CX9_FUEL_P: 60700
-  response: 7E80562F423025F
-- expected_values:
-    CX9_FUEL_P: 112700
-  response: 7E80562F4230467
-- expected_values:
-    CX9_FUEL_P: 133200
-  response: 7E80562F4230534
+    CX9_FUEL_P: 128000
+  response: 7E80562F4230500
