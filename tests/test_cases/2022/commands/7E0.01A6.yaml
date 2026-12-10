@@ -1,8 +1,8 @@
 command_id: 7E0.01A6
 test_cases:
 - expected_values:
-    ODO: 83564
-  response: 7E80641A6000CC038
+    ODO: 79917.8
+  response: 7E80641A6000C31CA
 - expected_values:
     ODO: 83609.5
   response: 7E80641A6000CC1FF

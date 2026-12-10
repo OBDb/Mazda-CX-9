@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.224028
+test_cases:
+- expected_values:
+    CX9_BAT_ESTIMATED_ST_CHG: 50
+  response: '7E80462402832'
+- expected_values:
+    CX9_BAT_ESTIMATED_ST_CHG: 51
+  response: '7E80462402833'
+- expected_values:
+    CX9_BAT_ESTIMATED_ST_CHG: 52
+  response: '7E80462402834'
