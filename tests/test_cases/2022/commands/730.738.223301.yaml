@@ -4,8 +4,14 @@ test_cases:
     CX9_STEER_WHL_ANG: 0
   response: '7380462330100'
 - expected_values:
+    CX9_STEER_WHL_ANG: 4
+  response: '7380462330101'
+- expected_values:
     CX9_STEER_WHL_ANG: 44
   response: 738046233010B
+- expected_values:
+    CX9_STEER_WHL_ANG: 68
+  response: '7380462330111'
 - expected_values:
     CX9_STEER_WHL_ANG: 228
   response: '7380462330139'

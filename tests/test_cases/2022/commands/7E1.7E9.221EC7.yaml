@@ -1,23 +1,11 @@
 command_id: 7E1.7E9.221EC7
 test_cases:
 - expected_values:
-    CX9_TQ_DES: 9
-  response: 7E905621EC701C2
+    CX9_TQ_DES: 0
+  response: 7E905621EC70000
 - expected_values:
-    CX9_TQ_DES: 205
-  response: 7E905621EC7280A
-- expected_values:
-    CX9_TQ_DES: 274
-  response: 7E905621EC73584
-- expected_values:
-    CX9_TQ_DES: -58
-  response: 7E905621EC7F4AC
-- expected_values:
-    CX9_TQ_DES: -22
-  response: 7E905621EC7FBB4
-- expected_values:
-    CX9_TQ_DES: -11
-  response: 7E905621EC7FDDA
+    CX9_TQ_DES: -26
+  response: 7E905621EC7FAEC
 - expected_values:
     CX9_TQ_DES: -2
   response: 7E905621EC7FF9C

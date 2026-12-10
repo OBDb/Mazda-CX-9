@@ -4,17 +4,11 @@ test_cases:
     CX9_GEN_CTRL: 10.01666
   response: 7E8056203780CD2
 - expected_values:
-    CX9_GEN_CTRL: 10.03192
-  response: 7E8056203780CD7
-- expected_values:
-    CX9_GEN_CTRL: 28.79562
-  response: 7E80562037824DB
-- expected_values:
-    CX9_GEN_CTRL: 29.20154
-  response: '7E8056203782560'
-- expected_values:
     CX9_GEN_CTRL: 32.29932
   response: '7E8056203782957'
 - expected_values:
-    CX9_GEN_CTRL: 39.35859
-  response: '7E8056203783260'
+    CX9_GEN_CTRL: 51.09964
+  response: '7E8056203784167'
+- expected_values:
+    CX9_GEN_CTRL: 51.47503
+  response: 7E80562037841E2

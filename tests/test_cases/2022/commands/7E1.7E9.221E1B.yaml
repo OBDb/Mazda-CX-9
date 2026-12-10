@@ -4,20 +4,8 @@ test_cases:
     CX9_SLAVE_T: 0
   response: 7E905621E1B0000
 - expected_values:
-    CX9_SLAVE_T: 1803
-  response: 7E905621E1B070B
-- expected_values:
     CX9_SLAVE_T: 3538
   response: 7E905621E1B0DD2
 - expected_values:
-    CX9_SLAVE_T: 4620
-  response: 7E905621E1B120C
-- expected_values:
-    CX9_SLAVE_T: 4767
-  response: 7E905621E1B129F
-- expected_values:
-    CX9_SLAVE_T: 5048
-  response: 7E905621E1B13B8
-- expected_values:
-    CX9_SLAVE_T: 6148
-  response: 7E905621E1B1804
+    CX9_SLAVE_T: 7521
+  response: 7E905621E1B1D61

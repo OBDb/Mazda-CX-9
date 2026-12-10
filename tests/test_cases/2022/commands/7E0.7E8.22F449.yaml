@@ -4,11 +4,20 @@ test_cases:
     CX9_M3_APP_ECM: 15.68627
   response: 7E80462F44928
 - expected_values:
+    CX9_M3_APP_ECM: 16.47059
+  response: 7E80462F4492A
+- expected_values:
     CX9_M3_APP_ECM: 17.64706
   response: 7E80462F4492D
 - expected_values:
     CX9_M3_APP_ECM: 18.43137
   response: 7E80462F4492F
+- expected_values:
+    CX9_M3_APP_ECM: 21.17647
+  response: 7E80462F44936
+- expected_values:
+    CX9_M3_APP_ECM: 25.4902
+  response: 7E80462F44941
 - expected_values:
     CX9_M3_APP_ECM: 29.80392
   response: 7E80462F4494C

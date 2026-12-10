@@ -4,17 +4,5 @@ test_cases:
     CX9_CYL_HEAD_T_7E0_2: 35
   response: 7E80462F4054B
 - expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 42
-  response: 7E80462F40552
-- expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 51
-  response: 7E80462F4055B
-- expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 53
-  response: 7E80462F4055D
-- expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 58
-  response: 7E80462F40562
-- expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 61
-  response: 7E80462F40565
+    CX9_CYL_HEAD_T_7E0_2: 81
+  response: 7E80462F40579

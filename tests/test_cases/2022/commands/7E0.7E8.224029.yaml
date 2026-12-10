@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CX9_BAT_FLUID_T: 24
   response: '7E80462402940'
+- expected_values:
+    CX9_BAT_FLUID_T: 26
+  response: '7E80462402942'

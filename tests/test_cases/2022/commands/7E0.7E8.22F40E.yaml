@@ -1,23 +1,8 @@
 command_id: 7E0.7E8.22F40E
 test_cases:
 - expected_values:
-    CX9_IGN_ANG_BTDC: 3
-  response: 7E80462F40E86
-- expected_values:
-    CX9_IGN_ANG_BTDC: 6
-  response: 7E80462F40E8C
-- expected_values:
-    CX9_IGN_ANG_BTDC: 7.5
-  response: 7E80462F40E8F
-- expected_values:
-    CX9_IGN_ANG_BTDC: 13.5
-  response: 7E80462F40E9B
-- expected_values:
-    CX9_IGN_ANG_BTDC: 14
-  response: 7E80462F40E9C
-- expected_values:
-    CX9_IGN_ANG_BTDC: 34
-  response: 7E80462F40EC4
+    CX9_IGN_ANG_BTDC: 2
+  response: 7E80462F40E84
 - expected_values:
     CX9_IGN_ANG_BTDC: 36.5
   response: 7E80462F40EC9
