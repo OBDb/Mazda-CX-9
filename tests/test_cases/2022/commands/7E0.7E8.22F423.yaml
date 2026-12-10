@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.22F423
 test_cases:
 - expected_values:
-    CX9_FUEL_P: 30600
-  response: 7E80562F4230132
+    CX9_FUEL_P: 30300
+  response: 7E80562F423012F
 - expected_values:
-    CX9_FUEL_P: 101700
-  response: 7E80562F42303F9
+    CX9_FUEL_P: 50800
+  response: 7E80562F42301FC
 - expected_values:
     CX9_FUEL_P: 128000
   response: 7E80562F4230500
+- expected_values:
+    CX9_FUEL_P: 161500
+  response: 7E80562F423064F

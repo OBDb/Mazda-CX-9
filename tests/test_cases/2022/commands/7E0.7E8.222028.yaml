@@ -4,11 +4,11 @@ test_cases:
     CX9_BRAKE_BOOSTER_P: 2.29
   response: 7E80562202800E5
 - expected_values:
-    CX9_BRAKE_BOOSTER_P: 2.46
-  response: 7E80562202800F6
-- expected_values:
     CX9_BRAKE_BOOSTER_P: 2.62
   response: '7E8056220280106'
 - expected_values:
-    CX9_BRAKE_BOOSTER_P: 6.36
-  response: 7E805622028027C
+    CX9_BRAKE_BOOSTER_P: 7.66
+  response: 7E80562202802FE
+- expected_values:
+    CX9_BRAKE_BOOSTER_P: 11.08
+  response: '7E8056220280454'
