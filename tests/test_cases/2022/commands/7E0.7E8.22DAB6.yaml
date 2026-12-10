@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22DAB6
+test_cases:
+- expected_values:
+    CX9_MIS_AVG_1: 9471
+    CX9_MIS_AVG_2: 63501
+    CX9_MIS_AVG_3: 62471
+  response: |-
+    7E8100A62DAB624FFF8
+    7E8210DF407C4000000

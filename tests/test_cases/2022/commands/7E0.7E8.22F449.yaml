@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F449
+test_cases:
+- expected_values:
+    CX9_M3_APP_ECM: 15.68627
+  response: 7E80462F44928
+- expected_values:
+    CX9_M3_APP_ECM: 17.64706
+  response: 7E80462F4492D
+- expected_values:
+    CX9_M3_APP_ECM: 18.43137
+  response: 7E80462F4492F
+- expected_values:
+    CX9_M3_APP_ECM: 29.80392
+  response: 7E80462F4494C
+- expected_values:
+    CX9_M3_APP_ECM: 30.19608
+  response: 7E80462F4494D
+- expected_values:
+    CX9_M3_APP_ECM: 31.37255
+  response: 7E80462F44950

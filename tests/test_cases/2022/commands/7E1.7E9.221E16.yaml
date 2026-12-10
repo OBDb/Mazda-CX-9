@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.221E16
+test_cases:
+- expected_values:
+    CX9_ACT_GEAR_RAT: 0.70728
+  response: 7E905621E160B51
+- expected_values:
+    CX9_ACT_GEAR_RAT: 1
+  response: 7E905621E161000
+- expected_values:
+    CX9_ACT_GEAR_RAT: 1.44995
+  response: 7E905621E161733
+- expected_values:
+    CX9_ACT_GEAR_RAT: 1.99292
+  response: 7E905621E161FE3
+- expected_values:
+    CX9_ACT_GEAR_RAT: 3.48706
+  response: 7E905621E1637CB
