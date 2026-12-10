@@ -4,5 +4,5 @@ test_cases:
     CX9_CYL_HEAD_T_7E0_2: 35
   response: 7E80462F4054B
 - expected_values:
-    CX9_CYL_HEAD_T_7E0_2: 81
-  response: 7E80462F40579
+    CX9_CYL_HEAD_T_7E0_2: 93
+  response: 7E80462F40585

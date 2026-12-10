@@ -4,8 +4,26 @@ test_cases:
     CX9_COOLING_FAN_DUTY: 0
   response: 7E8056203B90000
 - expected_values:
+    CX9_COOLING_FAN_DUTY: 2.06912
+  response: 7E8056203B902A6
+- expected_values:
     CX9_COOLING_FAN_DUTY: 29.99924
   response: 7E8056203B92666
+- expected_values:
+    CX9_COOLING_FAN_DUTY: 30.17319
+  response: 7E8056203B9269F
+- expected_values:
+    CX9_COOLING_FAN_DUTY: 31.25963
+  response: 7E8056203B92803
+- expected_values:
+    CX9_COOLING_FAN_DUTY: 31.458
+  response: 7E8056203B92844
+- expected_values:
+    CX9_COOLING_FAN_DUTY: 31.75402
+  response: 7E8056203B928A5
+- expected_values:
+    CX9_COOLING_FAN_DUTY: 32.14771
+  response: 7E8056203B92926
 - expected_values:
     CX9_COOLING_FAN_DUTY: 32.24842
   response: 7E8056203B92947

@@ -1,14 +1,14 @@
 command_id: 7E1.7E9.221EE4
 test_cases:
 - expected_values:
-    CX9_TQ_ACT: 9
-  response: 7E905621EE401C2
+    CX9_TQ_ACT: 2
+  response: 7E905621EE40064
 - expected_values:
-    CX9_TQ_ACT: 164
-  response: 7E905621EE42008
+    CX9_TQ_ACT: 169
+  response: 7E905621EE42102
 - expected_values:
     CX9_TQ_ACT: 655
   response: 7E905621EE47FFF
 - expected_values:
-    CX9_TQ_ACT: -18
-  response: 7E905621EE4FC7C
+    CX9_TQ_ACT: -5
+  response: 7E905621EE4FF06

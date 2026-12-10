@@ -4,14 +4,5 @@ test_cases:
     CX9_BAT_ESTIMATED_ST_CHG: 50
   response: '7E80462402832'
 - expected_values:
-    CX9_BAT_ESTIMATED_ST_CHG: 51
-  response: '7E80462402833'
-- expected_values:
-    CX9_BAT_ESTIMATED_ST_CHG: 52
-  response: '7E80462402834'
-- expected_values:
-    CX9_BAT_ESTIMATED_ST_CHG: 53
-  response: '7E80462402835'
-- expected_values:
-    CX9_BAT_ESTIMATED_ST_CHG: 54
-  response: '7E80462402836'
+    CX9_BAT_ESTIMATED_ST_CHG: 61
+  response: 7E8046240283D

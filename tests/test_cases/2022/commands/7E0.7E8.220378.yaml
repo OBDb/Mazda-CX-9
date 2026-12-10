@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.220378
 test_cases:
 - expected_values:
-    CX9_GEN_CTRL: 10.01666
-  response: 7E8056203780CD2
+    CX9_GEN_CTRL: 10.01361
+  response: 7E8056203780CD1
 - expected_values:
-    CX9_GEN_CTRL: 32.29932
-  response: '7E8056203782957'
+    CX9_GEN_CTRL: 33.07758
+  response: 7E8056203782A56
 - expected_values:
-    CX9_GEN_CTRL: 51.09964
-  response: '7E8056203784167'
+    CX9_GEN_CTRL: 63.22828
+  response: 7E80562037850ED
 - expected_values:
-    CX9_GEN_CTRL: 51.47503
-  response: 7E80562037841E2
+    CX9_GEN_CTRL: 64.7848
+  response: 7E80562037852EB

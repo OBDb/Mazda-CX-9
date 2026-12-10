@@ -4,26 +4,5 @@ test_cases:
     CX9_M3_APP_CAN: 7.84314
   response: 7E80462F44A14
 - expected_values:
-    CX9_M3_APP_CAN: 8.23529
-  response: 7E80462F44A15
-- expected_values:
-    CX9_M3_APP_CAN: 8.62745
-  response: 7E80462F44A16
-- expected_values:
-    CX9_M3_APP_CAN: 9.41176
-  response: 7E80462F44A18
-- expected_values:
-    CX9_M3_APP_CAN: 11.76471
-  response: 7E80462F44A1E
-- expected_values:
-    CX9_M3_APP_CAN: 12.54902
-  response: 7E80462F44A20
-- expected_values:
-    CX9_M3_APP_CAN: 12.94118
-  response: 7E80462F44A21
-- expected_values:
-    CX9_M3_APP_CAN: 16.07843
-  response: 7E80462F44A29
-- expected_values:
-    CX9_M3_APP_CAN: 16.47059
-  response: 7E80462F44A2A
+    CX9_M3_APP_CAN: 19.60784
+  response: 7E80462F44A32
