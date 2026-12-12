@@ -4,5 +4,5 @@ test_cases:
     CX9_TT_3: -50
   response: 72804622A0C00
 - expected_values:
-    CX9_TT_3: 50
-  response: 72804622A0C64
+    CX9_TT_3: 54
+  response: 72804622A0C68
