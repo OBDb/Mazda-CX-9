@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    CX9_FUEL_P: 29600
+  response: 7E80562F4230128
+- expected_values:
+    CX9_FUEL_P: 35400
+  response: 7E80562F4230162
+- expected_values:
+    CX9_FUEL_P: 38500
+  response: 7E80562F4230181
+- expected_values:
+    CX9_FUEL_P: 41900
+  response: 7E80562F42301A3
+- expected_values:
+    CX9_FUEL_P: 45000
+  response: 7E80562F42301C2
+- expected_values:
+    CX9_FUEL_P: 49400
+  response: 7E80562F42301EE
+- expected_values:
+    CX9_FUEL_P: 69200
+  response: 7E80562F42302B4
+- expected_values:
+    CX9_FUEL_P: 116100
+  response: 7E80562F4230489
+- expected_values:
+    CX9_FUEL_P: 143400
+  response: 7E80562F423059A

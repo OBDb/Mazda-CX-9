@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F411
+test_cases:
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 10.58824
+  response: 7E80462F4111B
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 12.15686
+  response: 7E80462F4111F
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 13.33333
+  response: 7E80462F41122
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 13.72549
+  response: 7E80462F41123
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 18.03922
+  response: 7E80462F4112E
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 18.43137
+  response: 7E80462F4112F
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 19.60784
+  response: 7E80462F41132
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 21.96078
+  response: 7E80462F41138
+- expected_values:
+    CX9_INT_SHUTTER_VLV_POS: 23.13725
+  response: 7E80462F4113B
